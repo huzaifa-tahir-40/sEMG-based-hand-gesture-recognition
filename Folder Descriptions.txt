@@ -1,0 +1,4 @@
+Raw Data: Contains raw EMG data.
+Filtered Data: Contains noise-free data.
+Features Extract: Contains extracted features using filtered data.
+Feature Engineering: Contains merging the dataset.
